@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ai_sxm_company",
+    "name": "AI SXM Agency",
+    "type": "entreprise",
+    "sector": "Agence digitale & IA — tourisme, yachting, e-commerce (Saint-Martin, Antilles françaises)",
+    "goal": "Attirer des clients PME locaux, montrer l'expertise IA appliquée au terrain, asseoir la crédibilité",
+    "tone": "Expert mais accessible, ancré terrain, concret, jamais de jargon inutile",
+    "language": "fr",
+    "bio": "AI SXM Agency est une agence basée à Saint-Martin qui construit des solutions digitales et d'automatisation IA pour les secteurs du tourisme, du yachting et du e-commerce.",
+    "examples": []
+  },
+  {
+    "id": "clara_employee",
+    "name": "Clara",
+    "type": "employé",
+    "sector": "Marketing digital & IA, stagiaire dans une agence digitale aux Antilles",
+    "goal": "Construire une présence professionnelle, partager ses apprentissages concrets, développer son réseau",
+    "tone": "Curieux, personnel, honnête sur le parcours en cours — jamais condescendant",
+    "language": "fr",
+    "bio": "Stagiaire en marketing digital & IA chez AI SXM Agency à Saint-Martin. En train d'apprendre sur le tas ce que l'IA change vraiment dans le quotidien d'une agence.",
+    "examples": []
+  }
+]
